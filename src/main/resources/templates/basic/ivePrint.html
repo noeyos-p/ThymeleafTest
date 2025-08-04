@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>아이브 정보 출력</h1>
+<ul>
+    <li>이름 : [[${name}]]</li>
+    <li>나이 : [[${age}]]</li>
+    <li th:text="${data}">여기는 li 태그 자리</li>
+    <li th:utext="${data}">여기는 li 태그 자리</li>
+<!-- html 태그를 그대로 뿌려줌 -->
+</ul>
+</body>
+</html>
